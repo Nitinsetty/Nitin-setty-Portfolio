@@ -39,3 +39,11 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# IDE & Agent tracking
+.agents/
+scratch/
+AGENTS.md
+CLAUDE.md
+.vscode/
+.wrangler/

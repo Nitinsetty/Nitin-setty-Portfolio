@@ -1,0 +1,6 @@
+name = "nitin-portfolio-contact"
+main = "assets/js/worker.js"
+compatibility_date = "2024-03-01"
+
+[vars]
+APPS_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbxV39FFK3OjlmWo77z_OkceFJmvHIsOsL3g4j_duKrUBMC63-FBTQ12aPrCgn7IpOeV/exec"

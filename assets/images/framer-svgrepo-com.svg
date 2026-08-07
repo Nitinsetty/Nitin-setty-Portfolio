@@ -1,0 +1,9 @@
+<svg viewBox="0 0 14 21" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M0 0H14V7H7L14 14H7V21L0 14V7H7L0 0Z" fill="url(#framer-grad)"/>
+  <defs>
+    <linearGradient id="framer-grad" x1="0" y1="0" x2="14" y2="21" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0055FF"/>
+      <stop offset="1" stop-color="#00AAFF"/>
+    </linearGradient>
+  </defs>
+</svg>
